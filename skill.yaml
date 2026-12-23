@@ -1,0 +1,6 @@
+name: "home_organizer"
+title: "家居收纳"
+description: "触发词「帮我收纳家居」。把「家里太乱」变成一个周末能干完的计划：先分区、再取舍、后收纳。"
+category: "Life"
+include_in_prompt: true
+version: "0.1.0"
